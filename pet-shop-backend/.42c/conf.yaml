@@ -1,0 +1,3 @@
+apis:
+  docs/openapi/openapi-product.yml:
+    alias: pet-shop-backend-product-api
